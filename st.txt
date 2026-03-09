@@ -1,0 +1,16 @@
+langgraph-doc-agent/
+│
+├── main.py
+├── agent_graph.py
+├── tools.py
+├── prompts.py
+│
+├── docs/
+│   ├── meeting_notes.txt
+│   ├── Operations.txt
+│   └── Report.txt
+│
+├── traces/
+│
+├── requirements.txt
+└── README.md
